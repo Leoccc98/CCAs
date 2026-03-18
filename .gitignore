@@ -1,0 +1,16 @@
+# Experiment data (large pcap/qlog files)
+shared/experiments/
+shared/keylog/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+*.iso
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
